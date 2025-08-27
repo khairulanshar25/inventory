@@ -1,0 +1,17 @@
+spring:
+  # Database Configuration
+  datasource:
+    url: jdbc:postgresql://localhost:5432/inventory_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  # Flyway Configuration
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    baseline-version: 0
+    url: jdbc:postgresql://localhost:5432/inventory_db
+    user: postgres
+    password: postgres
+    placeholder-replacement: false
+    table: flyway_schema_history
